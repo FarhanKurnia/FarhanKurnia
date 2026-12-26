@@ -10,31 +10,6 @@
   <a href="https://github.com/FarhanKurnia?tab=stars"><code>[ Stars ]</code></a>
 </p>
 
-### HOW I BUILD
-
-```text
-  [ React / Vite / Flutter / Angular ]       <- Interface that feels obvious to use
-              │
-              ▼
-  [ Go · Node.js · Laravel · Django]       <- Clean APIs, predictable state, low latency
-              │
-       ┌──────┴──────┐
-       ▼             ▼
-  [ Redis / Kafka ] [ MySQL / PG ] <- Caching, async events & durable storage
-       └──────┬──────┘
-              ▼
-  [ Docker · Kubernetes ]    <- Self-hosted, reproducible, observable
-```
-
-### ACTIVE SPECS
-
-| Layer | Details |
-| :--- | :--- |
-| **Core Focus** | Turning messy problems into shippable web & mobile systems |
-| **Networking** | Cisco Certified Support Technician (CCST) — Networking |
-| **Home Lab** | Running self-hosted Dockerized stacks on an Armbian STB server |
-| **Side Quests** | Local LLMs, automated workflows, and rapid product prototyping |
-
 ### COMMIT ACTIVITY
 
 <!-- Optional: bakal otomatis terisi kalau kamu pasang GitHub Action snake di langkah 3 -->
