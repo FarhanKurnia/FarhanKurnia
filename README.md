@@ -10,23 +10,23 @@
   <a href="https://github.com/FarhanKurnia?tab=stars"><code>[ Stars ]</code></a>
 </p>
 
-### `01 / HOW I BUILD`
+### HOW I BUILD
 
 ```text
-  [ React / Vite / Flutter ]       <- Interface that feels obvious to use
+  [ React / Vite / Flutter / Angular ]       <- Interface that feels obvious to use
               │
               ▼
-  [ Go · Node.js · Laravel ]       <- Clean APIs, predictable state, low latency
+  [ Go · Node.js · Laravel · Django]       <- Clean APIs, predictable state, low latency
               │
        ┌──────┴──────┐
        ▼             ▼
   [ Redis / Kafka ] [ MySQL / PG ] <- Caching, async events & durable storage
        └──────┬──────┘
               ▼
-  [ Docker · Armbian Home Lab ]    <- Self-hosted, reproducible, observable
+  [ Docker · Kubernetes ]    <- Self-hosted, reproducible, observable
 ```
 
-### `02 / ACTIVE SPECS`
+### ACTIVE SPECS
 
 | Layer | Details |
 | :--- | :--- |
@@ -35,7 +35,7 @@
 | **Home Lab** | Running self-hosted Dockerized stacks on an Armbian STB server |
 | **Side Quests** | Local LLMs, automated workflows, and rapid product prototyping |
 
-### `03 / COMMIT ACTIVITY`
+### COMMIT ACTIVITY
 
 <!-- Optional: bakal otomatis terisi kalau kamu pasang GitHub Action snake di langkah 3 -->
 <picture>
